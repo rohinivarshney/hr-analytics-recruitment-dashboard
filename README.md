@@ -39,3 +39,14 @@ The included dataset is synthetic and intended for demonstration. Each row repre
 
 ## Important
 This is a portfolio demonstration, not a production ATS or HRIS. The sample data is fictional. For real employee or candidate data, apply access controls, retention rules, consent and your organization's privacy policies.
+
+
+## GitHub Pages demo
+
+A static browser-based dashboard is in `docs/`. It uses HTML, CSS, JavaScript and Chart.js so it can run on GitHub Pages. The Streamlit/Python app remains available as `app.py` for local execution; GitHub Pages does not run Python server applications.
+
+To publish, open **Settings → Pages** in this repository, choose **Deploy from a branch**, select **main** and the **/docs** folder, then Save. Expected site URL:
+
+`https://rohinivarshney.github.io/hr-analytics-recruitment-dashboard/`
+
+Only this repository is involved. No other repository is changed.
