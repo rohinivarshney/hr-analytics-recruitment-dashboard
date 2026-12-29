@@ -1,0 +1,12 @@
+-- Create these measures after importing recruitment_data.csv as a table named Recruitment
+Total Requisitions = DISTINCTCOUNT(Recruitment[requisition_id])
+Total Hires = SUM(Recruitment[hires])
+Total Offers = SUM(Recruitment[offers])
+Candidates Sourced = SUM(Recruitment[candidates_sourced])
+Candidates Screened = SUM(Recruitment[screened])
+Interviews = SUM(Recruitment[interviews])
+Offer-to-Hire % = DIVIDE([Total Hires], [Total Offers], 0)
+Screening Rate % = DIVIDE([Candidates Screened], [Candidates Sourced], 0)
+Interview Rate % = DIVIDE([Interviews], [Candidates Screened], 0)
+Average Time to Fill (Days) = AVERAGEX(FILTER(Recruitment, Recruitment[hires] > 0), Recruitment[time_to_fill_days])
+Open Requisitions = CALCULATE([Total Requisitions], Recruitment[status] = "Open")
