@@ -1,0 +1,241 @@
+requisition_id,opened_date,closed_date,department,job_title,recruiter,location,source_channel,status,candidates_sourced,screened,interviews,offers,hires,time_to_fill_days,salary_lpa
+REQ-0001,2025-01-08,,Product,HR Generalist,Neha Kapoor,Remote,Naukri,On Hold,42,19,8,1,0,0,6.2
+REQ-0002,2025-01-15,,Sales,UX Designer,Riya Mehta,Mumbai,Employee Referral,In Progress,59,31,16,2,0,0,6.8
+REQ-0003,2025-01-22,2025-03-21,Marketing,DevOps Engineer,Kabir Singh,Noida,Indeed,Closed,76,45,16,5,2,58,7.5
+REQ-0004,2025-01-29,2025-04-08,Finance,Product Manager,Ananya Rao,Pune,Career Page,Hired,93,35,15,5,1,69,8.1
+REQ-0005,2025-02-05,,Human Resources,QA Engineer,Aarav Sharma,Hyderabad,Agency,Open,110,50,26,3,0,0,8.8
+REQ-0006,2025-02-12,,Customer Success,Customer Success Manager,Neha Kapoor,Bengaluru,LinkedIn,On Hold,32,17,6,1,0,0,9.4
+REQ-0007,2025-02-19,,Engineering,Data Analyst,Riya Mehta,Remote,Naukri,In Progress,49,29,12,1,0,0,10.1
+REQ-0008,2025-02-26,2025-05-04,Product,Account Executive,Kabir Singh,Mumbai,Employee Referral,Closed,66,25,13,4,1,67,10.7
+REQ-0009,2025-03-05,2025-04-06,Sales,Finance Analyst,Ananya Rao,Noida,Indeed,Hired,83,37,13,4,2,32,11.4
+REQ-0010,2025-03-12,,Marketing,Software Engineer,Aarav Sharma,Pune,Career Page,Open,100,52,22,3,0,0,12
+REQ-0011,2025-03-19,,Finance,HR Generalist,Neha Kapoor,Hyderabad,Agency,On Hold,117,69,35,4,0,0,12.7
+REQ-0012,2025-03-26,,Human Resources,UX Designer,Riya Mehta,Bengaluru,LinkedIn,In Progress,39,15,5,1,0,0,13.3
+REQ-0013,2025-04-02,2025-05-02,Customer Success,DevOps Engineer,Kabir Singh,Remote,Naukri,Closed,56,25,11,3,1,30,14
+REQ-0014,2025-04-09,2025-05-20,Engineering,Product Manager,Ananya Rao,Mumbai,Employee Referral,Hired,73,38,19,6,1,41,14.6
+REQ-0015,2025-04-16,,Product,QA Engineer,Aarav Sharma,Noida,Indeed,Open,90,53,19,2,0,0,15.3
+REQ-0016,2025-04-23,,Sales,Customer Success Manager,Neha Kapoor,Pune,Career Page,On Hold,107,41,18,2,0,0,15.9
+REQ-0017,2025-04-30,,Marketing,Data Analyst,Riya Mehta,Hyderabad,Agency,In Progress,29,13,7,1,0,0,16.6
+REQ-0018,2025-05-07,2025-06-15,Finance,Account Executive,Kabir Singh,Bengaluru,LinkedIn,Closed,46,24,8,2,2,39,5.5
+REQ-0019,2025-05-14,2025-07-03,Human Resources,Finance Analyst,Ananya Rao,Remote,Naukri,Hired,63,37,16,5,1,50,6.2
+REQ-0020,2025-05-21,,Customer Success,Software Engineer,Aarav Sharma,Mumbai,Employee Referral,Open,80,30,15,2,0,0,6.8
+REQ-0021,2025-05-28,,Engineering,HR Generalist,Neha Kapoor,Noida,Indeed,On Hold,97,44,15,2,0,0,7.5
+REQ-0022,2025-06-04,,Product,UX Designer,Riya Mehta,Pune,Career Page,In Progress,114,59,25,3,0,0,8.1
+REQ-0023,2025-06-11,2025-07-29,Sales,DevOps Engineer,Kabir Singh,Hyderabad,Agency,Closed,36,21,11,3,1,48,8.8
+REQ-0024,2025-06-18,2025-08-16,Marketing,Product Manager,Ananya Rao,Bengaluru,LinkedIn,Hired,53,20,7,2,2,59,9.4
+REQ-0025,2025-06-25,,Finance,QA Engineer,Aarav Sharma,Remote,Naukri,Open,70,32,14,2,0,0,10.1
+REQ-0026,2025-07-02,,Human Resources,Customer Success Manager,Neha Kapoor,Mumbai,Employee Referral,On Hold,87,45,23,3,0,0,10.7
+REQ-0027,2025-07-09,,Customer Success,Data Analyst,Riya Mehta,Noida,Indeed,In Progress,104,61,21,3,0,0,11.4
+REQ-0028,2025-07-16,2025-09-11,Engineering,Account Executive,Kabir Singh,Pune,Career Page,Closed,26,10,4,1,1,57,12
+REQ-0029,2025-07-23,2025-09-29,Product,Finance Analyst,Ananya Rao,Hyderabad,Agency,Hired,43,19,10,3,1,68,12.7
+REQ-0030,2025-07-30,,Sales,Software Engineer,Aarav Sharma,Bengaluru,LinkedIn,Open,60,31,11,1,0,0,13.3
+REQ-0031,2025-08-06,,Marketing,HR Generalist,Neha Kapoor,Remote,Naukri,On Hold,77,45,19,2,0,0,14
+REQ-0032,2025-08-13,,Finance,UX Designer,Riya Mehta,Mumbai,Employee Referral,In Progress,94,36,18,2,0,0,14.6
+REQ-0033,2025-08-20,2025-10-25,Human Resources,DevOps Engineer,Kabir Singh,Noida,Indeed,Closed,111,50,18,5,2,66,15.3
+REQ-0034,2025-08-27,2025-09-27,Customer Success,Product Manager,Ananya Rao,Pune,Career Page,Hired,33,17,7,2,1,31,15.9
+REQ-0035,2025-09-03,,Engineering,QA Engineer,Aarav Sharma,Hyderabad,Agency,Open,50,30,15,2,0,0,16.6
+REQ-0036,2025-09-10,,Product,Customer Success Manager,Neha Kapoor,Bengaluru,LinkedIn,On Hold,67,25,9,1,0,0,5.5
+REQ-0037,2025-09-17,,Sales,Data Analyst,Riya Mehta,Remote,Naukri,In Progress,84,38,16,2,0,0,6.2
+REQ-0038,2025-09-24,2025-10-23,Marketing,Account Executive,Kabir Singh,Mumbai,Employee Referral,Closed,101,53,27,8,1,29,6.8
+REQ-0039,2025-10-01,2025-11-10,Finance,Finance Analyst,Ananya Rao,Noida,Indeed,Hired,118,70,25,8,2,40,7.5
+REQ-0040,2025-10-08,,Human Resources,Software Engineer,Aarav Sharma,Pune,Career Page,Open,40,15,6,1,0,0,8.1
+REQ-0041,2025-10-15,,Customer Success,HR Generalist,Neha Kapoor,Hyderabad,Agency,On Hold,57,26,13,2,0,0,8.8
+REQ-0042,2025-10-22,,Engineering,UX Designer,Riya Mehta,Bengaluru,LinkedIn,In Progress,74,38,13,2,0,0,9.4
+REQ-0043,2025-10-29,2025-12-06,Product,DevOps Engineer,Kabir Singh,Remote,Naukri,Closed,91,54,23,7,1,38,10.1
+REQ-0044,2025-11-05,2025-12-24,Sales,Product Manager,Ananya Rao,Mumbai,Employee Referral,Hired,108,41,21,6,1,49,10.7
+REQ-0045,2025-11-12,,Marketing,QA Engineer,Aarav Sharma,Noida,Indeed,Open,30,14,5,1,0,0,11.4
+REQ-0046,2025-11-19,,Finance,Customer Success Manager,Neha Kapoor,Pune,Career Page,On Hold,47,24,10,1,0,0,12
+REQ-0047,2025-11-26,,Human Resources,Data Analyst,Riya Mehta,Hyderabad,Agency,In Progress,64,38,19,2,0,0,12.7
+REQ-0048,2025-12-03,2026-01-19,Customer Success,Account Executive,Kabir Singh,Bengaluru,LinkedIn,Closed,81,31,11,3,2,47,13.3
+REQ-0049,2025-12-10,2026-02-06,Engineering,Finance Analyst,Ananya Rao,Remote,Naukri,Hired,98,44,19,6,1,58,14
+REQ-0050,2025-12-17,,Product,Software Engineer,Aarav Sharma,Mumbai,Employee Referral,Open,115,60,31,4,0,0,14.6
+REQ-0051,2025-12-24,,Sales,HR Generalist,Neha Kapoor,Noida,Indeed,On Hold,37,22,8,1,0,0,15.3
+REQ-0052,2025-12-31,,Marketing,UX Designer,Riya Mehta,Pune,Career Page,In Progress,54,21,9,1,0,0,15.9
+REQ-0053,2026-01-07,2026-03-04,Finance,DevOps Engineer,Kabir Singh,Hyderabad,Agency,Closed,71,32,16,5,1,56,16.6
+REQ-0054,2026-01-14,2026-03-22,Human Resources,Product Manager,Ananya Rao,Bengaluru,LinkedIn,Hired,88,46,16,5,2,67,5.5
+REQ-0055,2026-01-21,,Customer Success,QA Engineer,Aarav Sharma,Remote,Naukri,Open,105,62,27,3,0,0,6.2
+REQ-0056,2026-01-28,,Engineering,Customer Success Manager,Neha Kapoor,Mumbai,Employee Referral,On Hold,27,10,5,1,0,0,6.8
+REQ-0057,2026-02-04,,Product,Data Analyst,Riya Mehta,Noida,Indeed,In Progress,44,20,7,1,0,0,7.5
+REQ-0058,2026-02-11,2026-04-17,Sales,Account Executive,Kabir Singh,Pune,Career Page,Closed,61,32,14,4,1,65,8.1
+REQ-0059,2026-02-18,2026-03-20,Marketing,Finance Analyst,Ananya Rao,Hyderabad,Agency,Hired,78,46,23,7,1,30,8.8
+REQ-0060,2026-02-25,,Finance,Software Engineer,Aarav Sharma,Bengaluru,LinkedIn,Open,95,36,13,2,0,0,9.4
+REQ-0061,2026-03-04,,Human Resources,HR Generalist,Neha Kapoor,Remote,Naukri,On Hold,112,50,22,3,0,0,10.1
+REQ-0062,2026-03-11,,Customer Success,UX Designer,Riya Mehta,Mumbai,Employee Referral,In Progress,34,18,9,1,0,0,10.7
+REQ-0063,2026-03-18,2026-04-15,Engineering,DevOps Engineer,Kabir Singh,Noida,Indeed,Closed,51,30,11,3,2,28,11.4
+REQ-0064,2026-03-25,2026-05-03,Product,Product Manager,Ananya Rao,Pune,Career Page,Hired,68,26,11,3,1,39,12
+REQ-0065,2026-04-01,,Sales,QA Engineer,Aarav Sharma,Hyderabad,Agency,Open,85,38,19,2,0,0,12.7
+REQ-0066,2026-04-08,,Marketing,Customer Success Manager,Neha Kapoor,Bengaluru,LinkedIn,On Hold,102,53,19,2,0,0,13.3
+REQ-0067,2026-04-15,,Finance,Data Analyst,Riya Mehta,Remote,Naukri,In Progress,119,70,30,4,0,0,14
+REQ-0068,2026-04-22,2026-05-29,Human Resources,Account Executive,Kabir Singh,Mumbai,Employee Referral,Closed,41,16,8,2,1,37,14.6
+REQ-0069,2026-04-29,2026-06-16,Customer Success,Finance Analyst,Ananya Rao,Noida,Indeed,Hired,58,26,9,3,2,48,15.3
+REQ-0070,2026-05-06,,Engineering,Software Engineer,Aarav Sharma,Pune,Career Page,Open,75,39,17,2,0,0,15.9
+REQ-0071,2026-05-13,,Product,HR Generalist,Neha Kapoor,Hyderabad,Agency,On Hold,92,54,28,3,0,0,16.6
+REQ-0072,2026-05-20,,Sales,UX Designer,Riya Mehta,Bengaluru,LinkedIn,In Progress,109,41,14,2,0,0,5.5
+REQ-0073,2026-05-27,2026-07-12,Marketing,DevOps Engineer,Kabir Singh,Remote,Naukri,Closed,31,14,6,2,1,46,6.2
+REQ-0074,2026-06-03,2026-07-30,Finance,Product Manager,Ananya Rao,Mumbai,Employee Referral,Hired,48,25,13,4,1,57,6.8
+REQ-0075,2026-06-10,,Human Resources,QA Engineer,Aarav Sharma,Noida,Indeed,Open,65,38,13,2,0,0,7.5
+REQ-0076,2026-06-17,,Customer Success,Customer Success Manager,Neha Kapoor,Pune,Career Page,On Hold,82,31,13,2,0,0,8.1
+REQ-0077,2026-06-24,,Engineering,Data Analyst,Riya Mehta,Hyderabad,Agency,In Progress,99,45,23,3,0,0,8.8
+REQ-0078,2026-07-01,2026-08-25,Product,Account Executive,Kabir Singh,Bengaluru,LinkedIn,Closed,116,60,21,6,2,55,9.4
+REQ-0079,2026-07-08,2026-09-12,Sales,Finance Analyst,Ananya Rao,Remote,Naukri,Hired,38,22,9,3,1,66,10.1
+REQ-0080,2026-07-15,,Marketing,Software Engineer,Aarav Sharma,Mumbai,Employee Referral,Open,55,21,11,1,0,0,10.7
+REQ-0081,2026-07-22,,Finance,HR Generalist,Neha Kapoor,Noida,Indeed,On Hold,72,32,11,1,0,0,11.4
+REQ-0082,2026-07-29,,Human Resources,UX Designer,Riya Mehta,Pune,Career Page,In Progress,89,46,20,2,0,0,12
+REQ-0083,2026-08-05,2026-10-08,Customer Success,DevOps Engineer,Kabir Singh,Hyderabad,Agency,Closed,106,63,32,10,1,64,12.7
+REQ-0084,2026-08-12,2026-09-10,Engineering,Product Manager,Ananya Rao,Bengaluru,LinkedIn,Hired,28,11,4,2,2,29,13.3
+REQ-0085,2026-08-19,,Product,QA Engineer,Aarav Sharma,Remote,Naukri,Open,45,20,9,1,0,0,14
+REQ-0086,2026-08-26,,Sales,Customer Success Manager,Neha Kapoor,Mumbai,Employee Referral,On Hold,62,32,16,2,0,0,14.6
+REQ-0087,2026-09-02,,Marketing,Data Analyst,Riya Mehta,Noida,Indeed,In Progress,79,47,16,2,0,0,15.3
+REQ-0088,2026-09-09,2026-10-06,Finance,Account Executive,Kabir Singh,Pune,Career Page,Closed,96,36,15,5,1,27,15.9
+REQ-0089,2026-09-16,2026-10-24,Human Resources,Finance Analyst,Ananya Rao,Hyderabad,Agency,Hired,113,51,26,8,1,38,16.6
+REQ-0090,2026-09-23,,Customer Success,Software Engineer,Aarav Sharma,Bengaluru,LinkedIn,Open,35,18,6,1,0,0,5.5
+REQ-0091,2026-09-30,,Engineering,HR Generalist,Neha Kapoor,Remote,Naukri,On Hold,52,31,13,2,0,0,6.2
+REQ-0092,2026-10-07,,Product,UX Designer,Riya Mehta,Mumbai,Employee Referral,In Progress,69,26,13,2,0,0,6.8
+REQ-0093,2026-10-14,2026-11-19,Sales,DevOps Engineer,Kabir Singh,Noida,Indeed,Closed,86,39,14,4,2,36,7.5
+REQ-0094,2026-10-21,2026-12-07,Marketing,Product Manager,Ananya Rao,Pune,Career Page,Hired,103,54,23,7,1,47,8.1
+REQ-0095,2026-10-28,,Finance,QA Engineer,Aarav Sharma,Hyderabad,Agency,Open,25,15,8,1,0,0,8.8
+REQ-0096,2026-11-04,,Human Resources,Customer Success Manager,Neha Kapoor,Bengaluru,LinkedIn,On Hold,42,16,6,1,0,0,9.4
+REQ-0097,2026-11-11,,Customer Success,Data Analyst,Riya Mehta,Remote,Naukri,In Progress,59,27,12,1,0,0,10.1
+REQ-0098,2026-11-18,2027-01-02,Engineering,Account Executive,Kabir Singh,Mumbai,Employee Referral,Closed,76,40,20,6,1,45,10.7
+REQ-0099,2025-01-04,2025-03-01,Product,Finance Analyst,Ananya Rao,Noida,Indeed,Hired,93,55,19,6,2,56,11.4
+REQ-0100,2025-01-11,,Sales,Software Engineer,Aarav Sharma,Pune,Career Page,Open,110,42,18,2,0,0,12
+REQ-0101,2025-01-18,,Marketing,HR Generalist,Neha Kapoor,Hyderabad,Agency,On Hold,32,14,7,1,0,0,12.7
+REQ-0102,2025-01-25,,Finance,UX Designer,Riya Mehta,Bengaluru,LinkedIn,In Progress,49,25,9,1,0,0,13.3
+REQ-0103,2025-02-01,2025-03-27,Human Resources,DevOps Engineer,Kabir Singh,Remote,Naukri,Closed,66,39,17,5,1,54,14
+REQ-0104,2025-02-08,2025-04-14,Customer Success,Product Manager,Ananya Rao,Mumbai,Employee Referral,Hired,83,32,16,5,1,65,14.6
+REQ-0105,2025-02-15,,Engineering,QA Engineer,Aarav Sharma,Noida,Indeed,Open,100,45,16,2,0,0,15.3
+REQ-0106,2025-02-22,,Product,Customer Success Manager,Neha Kapoor,Pune,Career Page,On Hold,117,61,26,3,0,0,15.9
+REQ-0107,2025-03-01,,Sales,Data Analyst,Riya Mehta,Hyderabad,Agency,In Progress,39,23,12,1,0,0,16.6
+REQ-0108,2025-03-08,2025-05-10,Marketing,Account Executive,Kabir Singh,Bengaluru,LinkedIn,Closed,56,21,7,2,2,63,5.5
+REQ-0109,2025-03-15,2025-04-12,Finance,Finance Analyst,Ananya Rao,Remote,Naukri,Hired,73,33,14,4,1,28,6.2
+REQ-0110,2025-03-22,,Human Resources,Software Engineer,Aarav Sharma,Mumbai,Employee Referral,Open,90,47,24,3,0,0,6.8
+REQ-0111,2025-03-29,,Customer Success,HR Generalist,Neha Kapoor,Noida,Indeed,On Hold,107,63,22,3,0,0,7.5
+REQ-0112,2025-04-05,,Engineering,UX Designer,Riya Mehta,Pune,Career Page,In Progress,29,11,5,1,0,0,8.1
+REQ-0113,2025-04-12,2025-05-08,Product,DevOps Engineer,Kabir Singh,Hyderabad,Agency,Closed,46,21,11,3,1,26,8.8
+REQ-0114,2025-04-19,2025-05-26,Sales,Product Manager,Ananya Rao,Bengaluru,LinkedIn,Hired,63,33,12,4,2,37,9.4
+REQ-0115,2025-04-26,,Marketing,QA Engineer,Aarav Sharma,Remote,Naukri,Open,80,47,20,2,0,0,10.1
+REQ-0116,2025-05-03,,Finance,Customer Success Manager,Neha Kapoor,Mumbai,Employee Referral,On Hold,97,37,19,2,0,0,10.7
+REQ-0117,2025-05-10,,Human Resources,Data Analyst,Riya Mehta,Noida,Indeed,In Progress,114,51,18,2,0,0,11.4
+REQ-0118,2025-05-17,2025-06-21,Customer Success,Account Executive,Kabir Singh,Pune,Career Page,Closed,36,19,8,2,1,35,12
+REQ-0119,2025-05-24,2025-07-09,Engineering,Finance Analyst,Ananya Rao,Hyderabad,Agency,Hired,53,31,16,5,1,46,12.7
+REQ-0120,2025-05-31,,Product,Software Engineer,Aarav Sharma,Bengaluru,LinkedIn,Open,70,27,9,1,0,0,13.3
+REQ-0121,2025-06-07,,Sales,HR Generalist,Neha Kapoor,Remote,Naukri,On Hold,87,39,17,2,0,0,14
+REQ-0122,2025-06-14,,Marketing,UX Designer,Riya Mehta,Mumbai,Employee Referral,In Progress,104,54,28,3,0,0,14.6
+REQ-0123,2025-06-21,2025-08-04,Finance,DevOps Engineer,Kabir Singh,Noida,Indeed,Closed,26,15,5,2,2,44,15.3
+REQ-0124,2025-06-28,2025-08-22,Human Resources,Product Manager,Ananya Rao,Pune,Career Page,Hired,43,16,7,2,1,55,15.9
+REQ-0125,2025-07-05,,Customer Success,QA Engineer,Aarav Sharma,Hyderabad,Agency,Open,60,27,14,2,0,0,16.6
+REQ-0126,2025-07-12,,Engineering,Customer Success Manager,Neha Kapoor,Bengaluru,LinkedIn,On Hold,77,40,14,2,0,0,5.5
+REQ-0127,2025-07-19,,Product,Data Analyst,Riya Mehta,Remote,Naukri,In Progress,94,55,24,3,0,0,6.2
+REQ-0128,2025-07-26,2025-09-17,Sales,Account Executive,Kabir Singh,Mumbai,Employee Referral,Closed,111,42,21,6,1,53,6.8
+REQ-0129,2025-08-02,2025-10-05,Marketing,Finance Analyst,Ananya Rao,Noida,Indeed,Hired,33,15,5,2,2,64,7.5
+REQ-0130,2025-08-09,,Finance,Software Engineer,Aarav Sharma,Pune,Career Page,Open,50,26,11,1,0,0,8.1
+REQ-0131,2025-08-16,,Human Resources,HR Generalist,Neha Kapoor,Hyderabad,Agency,On Hold,67,40,20,2,0,0,8.8
+REQ-0132,2025-08-23,,Customer Success,UX Designer,Riya Mehta,Bengaluru,LinkedIn,In Progress,84,32,11,1,0,0,9.4
+REQ-0133,2025-08-30,2025-10-31,Engineering,DevOps Engineer,Kabir Singh,Remote,Naukri,Closed,101,45,19,6,1,62,10.1
+REQ-0134,2025-09-06,2025-10-03,Product,Product Manager,Ananya Rao,Mumbai,Employee Referral,Hired,118,61,31,9,1,27,10.7
+REQ-0135,2025-09-13,,Sales,QA Engineer,Aarav Sharma,Noida,Indeed,Open,40,24,8,1,0,0,11.4
+REQ-0136,2025-09-20,,Marketing,Customer Success Manager,Neha Kapoor,Pune,Career Page,On Hold,57,22,9,1,0,0,12
+REQ-0137,2025-09-27,,Finance,Data Analyst,Riya Mehta,Hyderabad,Agency,In Progress,74,33,17,2,0,0,12.7
+REQ-0138,2025-10-04,2025-10-29,Human Resources,Account Executive,Kabir Singh,Bengaluru,LinkedIn,Closed,91,47,16,5,2,25,13.3
+REQ-0139,2025-10-11,2025-11-16,Customer Success,Finance Analyst,Ananya Rao,Remote,Naukri,Hired,108,64,28,8,1,36,14
+REQ-0140,2025-10-18,,Engineering,Software Engineer,Aarav Sharma,Mumbai,Employee Referral,Open,30,11,6,1,0,0,14.6
+REQ-0141,2025-10-25,,Product,HR Generalist,Neha Kapoor,Noida,Indeed,On Hold,47,21,7,1,0,0,15.3
+REQ-0142,2025-11-01,,Sales,UX Designer,Riya Mehta,Pune,Career Page,In Progress,64,33,14,2,0,0,15.9
+REQ-0143,2025-11-08,2025-12-12,Marketing,DevOps Engineer,Kabir Singh,Hyderabad,Agency,Closed,81,48,24,7,1,34,16.6
+REQ-0144,2025-11-15,2025-12-30,Finance,Product Manager,Ananya Rao,Bengaluru,LinkedIn,Hired,98,37,13,4,2,45,5.5
+REQ-0145,2025-11-22,,Human Resources,QA Engineer,Aarav Sharma,Remote,Naukri,Open,115,52,22,3,0,0,6.2
+REQ-0146,2025-11-29,,Customer Success,Customer Success Manager,Neha Kapoor,Mumbai,Employee Referral,On Hold,37,19,10,1,0,0,6.8
+REQ-0147,2025-12-06,,Engineering,Data Analyst,Riya Mehta,Noida,Indeed,In Progress,54,32,11,1,0,0,7.5
+REQ-0148,2025-12-13,2026-01-25,Product,Account Executive,Kabir Singh,Pune,Career Page,Closed,71,27,12,4,1,43,8.1
+REQ-0149,2025-12-20,2026-02-12,Sales,Finance Analyst,Ananya Rao,Hyderabad,Agency,Hired,88,40,20,6,1,54,8.8
+REQ-0150,2025-12-27,,Marketing,Software Engineer,Aarav Sharma,Bengaluru,LinkedIn,Open,105,55,19,2,0,0,9.4
+REQ-0151,2026-01-03,,Finance,HR Generalist,Neha Kapoor,Remote,Naukri,On Hold,27,16,7,1,0,0,10.1
+REQ-0152,2026-01-10,,Human Resources,UX Designer,Riya Mehta,Mumbai,Employee Referral,In Progress,44,17,9,1,0,0,10.7
+REQ-0153,2026-01-17,2026-03-10,Customer Success,DevOps Engineer,Kabir Singh,Noida,Indeed,Closed,61,27,9,3,2,52,11.4
+REQ-0154,2026-01-24,2026-03-28,Engineering,Product Manager,Ananya Rao,Pune,Career Page,Hired,78,41,18,5,1,63,12
+REQ-0155,2026-01-31,,Product,QA Engineer,Aarav Sharma,Hyderabad,Agency,Open,95,56,29,3,0,0,12.7
+REQ-0156,2026-02-07,,Sales,Customer Success Manager,Neha Kapoor,Bengaluru,LinkedIn,On Hold,112,43,15,2,0,0,13.3
+REQ-0157,2026-02-14,,Marketing,Data Analyst,Riya Mehta,Remote,Naukri,In Progress,34,15,6,1,0,0,14
+REQ-0158,2026-02-21,2026-04-23,Finance,Account Executive,Kabir Singh,Mumbai,Employee Referral,Closed,51,27,14,4,1,61,14.6
+REQ-0159,2026-02-28,2026-03-26,Human Resources,Finance Analyst,Ananya Rao,Noida,Indeed,Hired,68,40,14,4,2,26,15.3
+REQ-0160,2026-03-07,,Customer Success,Software Engineer,Aarav Sharma,Pune,Career Page,Open,85,32,14,2,0,0,15.9
+REQ-0161,2026-03-14,,Engineering,HR Generalist,Neha Kapoor,Hyderabad,Agency,On Hold,102,46,23,3,0,0,16.6
+REQ-0162,2026-03-21,,Product,UX Designer,Riya Mehta,Bengaluru,LinkedIn,In Progress,119,62,22,3,0,0,5.5
+REQ-0163,2026-03-28,2026-06-06,Sales,DevOps Engineer,Kabir Singh,Remote,Naukri,Closed,41,24,10,3,1,70,6.2
+REQ-0164,2026-04-04,2026-05-09,Marketing,Product Manager,Ananya Rao,Mumbai,Employee Referral,Hired,58,22,11,3,1,35,6.8
+REQ-0165,2026-04-11,,Finance,QA Engineer,Aarav Sharma,Noida,Indeed,Open,75,34,12,1,0,0,7.5
+REQ-0166,2026-04-18,,Human Resources,Customer Success Manager,Neha Kapoor,Pune,Career Page,On Hold,92,48,21,3,0,0,8.1
+REQ-0167,2026-04-25,,Customer Success,Data Analyst,Riya Mehta,Hyderabad,Agency,In Progress,109,64,33,4,0,0,8.8
+REQ-0168,2026-05-02,2026-06-04,Engineering,Account Executive,Kabir Singh,Bengaluru,LinkedIn,Closed,31,12,4,2,2,33,9.4
+REQ-0169,2026-05-09,2026-06-22,Product,Finance Analyst,Ananya Rao,Remote,Naukri,Hired,48,22,9,3,1,44,10.1
+REQ-0170,2026-05-16,,Sales,Software Engineer,Aarav Sharma,Mumbai,Employee Referral,Open,65,34,17,2,0,0,10.7
+REQ-0171,2026-05-23,,Marketing,HR Generalist,Neha Kapoor,Noida,Indeed,On Hold,82,48,17,2,0,0,11.4
+REQ-0172,2026-05-30,,Finance,UX Designer,Riya Mehta,Pune,Career Page,In Progress,99,38,16,2,0,0,12
+REQ-0173,2026-06-06,2026-07-18,Human Resources,DevOps Engineer,Kabir Singh,Hyderabad,Agency,Closed,116,52,27,8,1,42,12.7
+REQ-0174,2026-06-13,2026-08-05,Customer Success,Product Manager,Ananya Rao,Bengaluru,LinkedIn,Hired,38,20,7,2,2,53,13.3
+REQ-0175,2026-06-20,,Engineering,QA Engineer,Aarav Sharma,Remote,Naukri,Open,55,32,14,2,0,0,14
+REQ-0176,2026-06-27,,Product,Customer Success Manager,Neha Kapoor,Mumbai,Employee Referral,On Hold,72,27,14,2,0,0,14.6
+REQ-0177,2026-07-04,,Sales,Data Analyst,Riya Mehta,Noida,Indeed,In Progress,89,40,14,2,0,0,15.3
+REQ-0178,2026-07-11,2026-08-31,Marketing,Account Executive,Kabir Singh,Pune,Career Page,Closed,106,55,24,7,1,51,15.9
+REQ-0179,2026-07-18,2026-09-18,Finance,Finance Analyst,Ananya Rao,Hyderabad,Agency,Hired,28,17,9,3,1,62,16.6
+REQ-0180,2026-07-25,,Human Resources,Software Engineer,Aarav Sharma,Bengaluru,LinkedIn,Open,45,17,6,1,0,0,5.5
+REQ-0181,2026-08-01,,Customer Success,HR Generalist,Neha Kapoor,Remote,Naukri,On Hold,62,28,12,1,0,0,6.2
+REQ-0182,2026-08-08,,Engineering,UX Designer,Riya Mehta,Mumbai,Employee Referral,In Progress,79,41,21,3,0,0,6.8
+REQ-0183,2026-08-15,2026-10-14,Product,DevOps Engineer,Kabir Singh,Noida,Indeed,Closed,96,57,20,6,2,60,7.5
+REQ-0184,2026-08-22,2026-09-16,Sales,Product Manager,Ananya Rao,Pune,Career Page,Hired,113,43,18,5,1,25,8.1
+REQ-0185,2026-08-29,,Marketing,QA Engineer,Aarav Sharma,Hyderabad,Agency,Open,35,16,8,1,0,0,8.8
+REQ-0186,2026-09-05,,Finance,Customer Success Manager,Neha Kapoor,Bengaluru,LinkedIn,On Hold,52,27,9,1,0,0,9.4
+REQ-0187,2026-09-12,,Human Resources,Data Analyst,Riya Mehta,Remote,Naukri,In Progress,69,41,18,2,0,0,10.1
+REQ-0188,2026-09-19,2026-11-27,Customer Success,Account Executive,Kabir Singh,Mumbai,Employee Referral,Closed,86,33,17,5,1,69,10.7
+REQ-0189,2026-09-26,2026-10-30,Engineering,Finance Analyst,Ananya Rao,Noida,Indeed,Hired,103,46,16,5,2,34,11.4
+REQ-0190,2026-10-03,,Product,Software Engineer,Aarav Sharma,Pune,Career Page,Open,25,13,6,1,0,0,12
+REQ-0191,2026-10-10,,Sales,HR Generalist,Neha Kapoor,Hyderabad,Agency,On Hold,42,25,13,2,0,0,12.7
+REQ-0192,2026-10-17,,Marketing,UX Designer,Riya Mehta,Bengaluru,LinkedIn,In Progress,59,22,8,1,0,0,13.3
+REQ-0193,2026-10-24,2026-11-25,Finance,DevOps Engineer,Kabir Singh,Remote,Naukri,Closed,76,34,15,5,1,32,14
+REQ-0194,2026-10-31,2026-12-13,Human Resources,Product Manager,Ananya Rao,Mumbai,Employee Referral,Hired,93,48,24,7,1,43,14.6
+REQ-0195,2026-11-07,,Customer Success,QA Engineer,Aarav Sharma,Noida,Indeed,Open,110,65,23,3,0,0,15.3
+REQ-0196,2026-11-14,,Engineering,Customer Success Manager,Neha Kapoor,Pune,Career Page,On Hold,32,12,5,1,0,0,15.9
+REQ-0197,2026-11-21,,Product,Data Analyst,Riya Mehta,Hyderabad,Agency,In Progress,49,22,11,1,0,0,16.6
+REQ-0198,2025-01-07,2025-02-17,Sales,Account Executive,Kabir Singh,Bengaluru,LinkedIn,Closed,66,34,12,4,2,41,5.5
+REQ-0199,2025-01-14,2025-03-07,Marketing,Finance Analyst,Ananya Rao,Remote,Naukri,Hired,83,49,21,6,1,52,6.2
+REQ-0200,2025-01-21,,Finance,Software Engineer,Aarav Sharma,Mumbai,Employee Referral,Open,100,38,19,2,0,0,6.8
+REQ-0201,2025-01-28,,Human Resources,HR Generalist,Neha Kapoor,Noida,Indeed,On Hold,117,53,19,2,0,0,7.5
+REQ-0202,2025-02-04,,Customer Success,UX Designer,Riya Mehta,Pune,Career Page,In Progress,39,20,9,1,0,0,8.1
+REQ-0203,2025-02-11,2025-04-02,Engineering,DevOps Engineer,Kabir Singh,Hyderabad,Agency,Closed,56,33,17,5,1,50,8.8
+REQ-0204,2025-02-18,2025-04-20,Product,Product Manager,Ananya Rao,Bengaluru,LinkedIn,Hired,73,28,10,3,2,61,9.4
+REQ-0205,2025-02-25,,Sales,QA Engineer,Aarav Sharma,Remote,Naukri,Open,90,41,18,2,0,0,10.1
+REQ-0206,2025-03-04,,Marketing,Customer Success Manager,Neha Kapoor,Mumbai,Employee Referral,On Hold,107,56,29,3,0,0,10.7
+REQ-0207,2025-03-11,,Finance,Data Analyst,Riya Mehta,Noida,Indeed,In Progress,29,17,6,1,0,0,11.4
+REQ-0208,2025-03-18,2025-05-16,Human Resources,Account Executive,Kabir Singh,Pune,Career Page,Closed,46,17,7,2,1,59,12
+REQ-0209,2025-03-25,2025-06-03,Customer Success,Finance Analyst,Ananya Rao,Hyderabad,Agency,Hired,63,28,14,4,1,70,12.7
+REQ-0210,2025-04-01,,Engineering,Software Engineer,Aarav Sharma,Bengaluru,LinkedIn,Open,80,42,15,2,0,0,13.3
+REQ-0211,2025-04-08,,Product,HR Generalist,Neha Kapoor,Remote,Naukri,On Hold,97,57,25,3,0,0,14
+REQ-0212,2025-04-15,,Sales,UX Designer,Riya Mehta,Mumbai,Employee Referral,In Progress,114,43,22,3,0,0,14.6
+REQ-0213,2025-04-22,2025-06-29,Marketing,DevOps Engineer,Kabir Singh,Noida,Indeed,Closed,36,16,6,2,2,68,15.3
+REQ-0214,2025-04-29,2025-06-01,Finance,Product Manager,Ananya Rao,Pune,Career Page,Hired,53,28,12,4,1,33,15.9
+REQ-0215,2025-05-06,,Human Resources,QA Engineer,Aarav Sharma,Hyderabad,Agency,Open,70,41,21,3,0,0,16.6
+REQ-0216,2025-05-13,,Customer Success,Customer Success Manager,Neha Kapoor,Bengaluru,LinkedIn,On Hold,87,33,12,1,0,0,5.5
+REQ-0217,2025-05-20,,Engineering,Data Analyst,Riya Mehta,Remote,Naukri,In Progress,104,47,20,2,0,0,6.2
+REQ-0218,2025-05-27,2025-06-27,Product,Account Executive,Kabir Singh,Mumbai,Employee Referral,Closed,26,14,7,2,1,31,6.8
+REQ-0219,2025-06-03,2025-07-15,Sales,Finance Analyst,Ananya Rao,Noida,Indeed,Hired,43,25,9,3,2,42,7.5
+REQ-0220,2025-06-10,,Marketing,Software Engineer,Aarav Sharma,Pune,Career Page,Open,60,23,10,1,0,0,8.1
+REQ-0221,2025-06-17,,Finance,HR Generalist,Neha Kapoor,Hyderabad,Agency,On Hold,77,35,18,2,0,0,8.8
+REQ-0222,2025-06-24,,Human Resources,UX Designer,Riya Mehta,Bengaluru,LinkedIn,In Progress,94,49,17,2,0,0,9.4
+REQ-0223,2025-07-01,2025-08-10,Customer Success,DevOps Engineer,Kabir Singh,Remote,Naukri,Closed,111,65,28,8,1,40,10.1
+REQ-0224,2025-07-08,2025-08-28,Engineering,Product Manager,Ananya Rao,Mumbai,Employee Referral,Hired,33,13,7,2,1,51,10.7
+REQ-0225,2025-07-15,,Product,QA Engineer,Aarav Sharma,Noida,Indeed,Open,50,23,8,1,0,0,11.4
+REQ-0226,2025-07-22,,Sales,Customer Success Manager,Neha Kapoor,Pune,Career Page,On Hold,67,35,15,2,0,0,12
+REQ-0227,2025-07-29,,Marketing,Data Analyst,Riya Mehta,Hyderabad,Agency,In Progress,84,50,26,3,0,0,12.7
+REQ-0228,2025-08-05,2025-09-23,Finance,Account Executive,Kabir Singh,Bengaluru,LinkedIn,Closed,101,38,13,4,2,49,13.3
+REQ-0229,2025-08-12,2025-10-11,Human Resources,Finance Analyst,Ananya Rao,Remote,Naukri,Hired,118,53,23,7,1,60,14
+REQ-0230,2025-08-19,,Customer Success,Software Engineer,Aarav Sharma,Mumbai,Employee Referral,Open,40,21,11,1,0,0,14.6
+REQ-0231,2025-08-26,,Engineering,HR Generalist,Neha Kapoor,Noida,Indeed,On Hold,57,34,12,1,0,0,15.3
+REQ-0232,2025-09-02,,Product,UX Designer,Riya Mehta,Pune,Career Page,In Progress,74,28,12,1,0,0,15.9
+REQ-0233,2025-09-09,2025-11-06,Sales,DevOps Engineer,Kabir Singh,Hyderabad,Agency,Closed,91,41,21,6,1,58,16.6
+REQ-0234,2025-09-16,2025-11-24,Marketing,Product Manager,Ananya Rao,Bengaluru,LinkedIn,Hired,108,56,20,6,2,69,5.5
+REQ-0235,2025-09-23,,Finance,QA Engineer,Aarav Sharma,Remote,Naukri,Open,30,18,8,1,0,0,6.2
+REQ-0236,2025-09-30,,Human Resources,Customer Success Manager,Neha Kapoor,Mumbai,Employee Referral,On Hold,47,18,9,1,0,0,6.8
+REQ-0237,2025-10-07,,Customer Success,Data Analyst,Riya Mehta,Noida,Indeed,In Progress,64,29,10,1,0,0,7.5
+REQ-0238,2025-10-14,2025-12-20,Engineering,Account Executive,Kabir Singh,Pune,Career Page,Closed,81,42,18,5,1,67,8.1
+REQ-0239,2025-10-21,2025-11-22,Product,Finance Analyst,Ananya Rao,Hyderabad,Agency,Hired,98,58,30,9,1,32,8.8
+REQ-0240,2025-10-28,,Sales,Software Engineer,Aarav Sharma,Bengaluru,LinkedIn,Open,115,44,15,2,0,0,9.4
